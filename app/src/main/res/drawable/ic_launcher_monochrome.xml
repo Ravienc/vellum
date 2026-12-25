@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Monochrome silhouette for Android 13+ Material You themed icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Back sheet -->
+    <group android:rotation="-14" android:pivotX="47" android:pivotY="57">
+        <path
+            android:fillColor="#FF000000"
+            android:fillAlpha="0.55"
+            android:pathData="M34,30 h22 a5,5 0 0,1 5,5 v38 a5,5 0 0,1 -5,5 h-22 a5,5 0 0,1 -5,-5 v-38 a5,5 0 0,1 5,-5 Z" />
+    </group>
+
+    <!-- Front sheet -->
+    <group android:rotation="9" android:pivotX="59" android:pivotY="54">
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M43,30 h24 a5,5 0 0,1 5,5 v38 a5,5 0 0,1 -5,5 h-24 a5,5 0 0,1 -5,-5 v-38 a5,5 0 0,1 5,-5 Z M44,44 h11 v3.5 h-11 Z M44,52 h22 v2.8 h-22 Z M44,58 h22 v2.8 h-22 Z M44,64 h15 v2.8 h-15 Z"
+            android:fillType="evenOdd" />
+    </group>
+</vector>

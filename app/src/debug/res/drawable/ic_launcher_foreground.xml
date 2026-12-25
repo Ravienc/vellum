@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: wireframe version of the Vellum icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group android:rotation="-14" android:pivotX="47" android:pivotY="57">
+        <path
+            android:strokeColor="#FF7FD3FF"
+            android:strokeWidth="1.4"
+            android:strokeLineJoin="round"
+            android:pathData="M34,30 h22 a5,5 0 0,1 5,5 v38 a5,5 0 0,1 -5,5 h-22 a5,5 0 0,1 -5,-5 v-38 a5,5 0 0,1 5,-5 Z" />
+    </group>
+
+    <group android:rotation="9" android:pivotX="59" android:pivotY="54">
+        <path
+            android:fillColor="#FF0E2A47"
+            android:strokeColor="#FF7FD3FF"
+            android:strokeWidth="1.4"
+            android:strokeLineJoin="round"
+            android:pathData="M43,30 h24 a5,5 0 0,1 5,5 v38 a5,5 0 0,1 -5,5 h-24 a5,5 0 0,1 -5,-5 v-38 a5,5 0 0,1 5,-5 Z" />
+        <path
+            android:strokeColor="#FF7FD3FF"
+            android:strokeWidth="1.2"
+            android:pathData="M59,30 v13 l3.5,-2.5 l3.5,2.5 v-13" />
+        <path
+            android:strokeColor="#FF7FD3FF"
+            android:strokeWidth="1.2"
+            android:pathData="M44,45 h11 M44,53 h22 M44,59 h22 M44,65 h15" />
+    </group>
+</vector>

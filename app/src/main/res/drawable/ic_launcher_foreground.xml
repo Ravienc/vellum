@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Vellum: two overlapping rounded folio sheets forming a subtle V silhouette -->
+
+    <!-- Back sheet (tilted left, deep indigo) -->
+    <group android:rotation="-14" android:pivotX="47" android:pivotY="57">
+        <path
+            android:fillColor="#FF3F51B5"
+            android:pathData="M34,30 h22 a5,5 0 0,1 5,5 v38 a5,5 0 0,1 -5,5 h-22 a5,5 0 0,1 -5,-5 v-38 a5,5 0 0,1 5,-5 Z" />
+        <!-- Subtle tonal accent strip along top of back sheet -->
+        <path
+            android:fillColor="#FF6573C3"
+            android:pathData="M34,38 h18 v3 h-18 Z" />
+        <path
+            android:fillColor="#FF6573C3"
+            android:pathData="M34,45 h12 v3 h-12 Z" />
+    </group>
+
+    <!-- Soft contact shadow behind front sheet -->
+    <group android:rotation="9" android:pivotX="60" android:pivotY="55">
+        <path
+            android:fillColor="#1F1A237E"
+            android:pathData="M43,31 h24 a5,5 0 0,1 5,5 v38 a5,5 0 0,1 -5,5 h-24 a5,5 0 0,1 -5,-5 v-38 a5,5 0 0,1 5,-5 Z" />
+    </group>
+
+    <!-- Front sheet (tilted right, crisp white with soft indigo border) -->
+    <group android:rotation="9" android:pivotX="59" android:pivotY="54">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:strokeColor="#FFD2D8EC"
+            android:strokeWidth="1.0"
+            android:pathData="M43,30 h24 a5,5 0 0,1 5,5 v38 a5,5 0 0,1 -5,5 h-24 a5,5 0 0,1 -5,-5 v-38 a5,5 0 0,1 5,-5 Z" />
+        <!-- Bookmark ribbon notch at top-right -->
+        <path
+            android:fillColor="#FFE05A47"
+            android:pathData="M59,29.5 h7 v14 l-3.5,-2.8 l-3.5,2.8 Z" />
+        <!-- Clean document lines -->
+        <path
+            android:fillColor="#FF3F51B5"
+            android:pathData="M44,44 h11 v3.5 h-11 Z" />
+        <path
+            android:fillColor="#FFC8CFE6"
+            android:pathData="M44,52 h22 v2.8 h-22 Z" />
+        <path
+            android:fillColor="#FFC8CFE6"
+            android:pathData="M44,58 h22 v2.8 h-22 Z" />
+        <path
+            android:fillColor="#FFC8CFE6"
+            android:pathData="M44,64 h15 v2.8 h-15 Z" />
+    </group>
+</vector>

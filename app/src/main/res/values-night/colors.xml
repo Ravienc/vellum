@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Night values for Vellum's Material 3 fallback palette.
+     Overridden dynamically on Android 12+ when Material You colors are enabled,
+     and overridden to pure black surfaces when AMOLED mode is enabled.
+-->
+<resources>
+    <color name="gander_primary">@color/gander_night_primary</color>
+    <color name="gander_on_primary">@color/gander_night_on_primary</color>
+    <color name="gander_primary_container">#2A3A9C</color>
+    <color name="gander_on_primary_container">#DFE2FF</color>
+    <color name="gander_secondary">#C1C5DC</color>
+    <color name="gander_on_secondary">#2B3042</color>
+    <color name="gander_secondary_container">#414659</color>
+    <color name="gander_on_secondary_container">#DDE1F9</color>
+    <color name="gander_tertiary">#FFB4A6</color>
+    <color name="gander_on_tertiary">#541E15</color>
+    <color name="gander_tertiary_container">#703429</color>
+    <color name="gander_on_tertiary_container">#FFDAD3</color>
+    <color name="gander_error">#FFB4AB</color>
+    <color name="gander_on_error">#690005</color>
+    <color name="gander_error_container">#93000A</color>
+    <color name="gander_on_error_container">#FFDAD6</color>
+    <color name="gander_surface">#121318</color>
+    <color name="gander_on_surface">@color/gander_night_on_surface</color>
+    <color name="gander_surface_variant">#45464F</color>
+    <color name="gander_on_surface_variant">@color/gander_night_on_surface_variant</color>
+    <color name="gander_surface_container_lowest">#0D0E13</color>
+    <color name="gander_surface_container_low">#1A1B21</color>
+    <color name="gander_surface_container">@color/gander_night_surface_container</color>
+    <color name="gander_surface_container_high">#28292F</color>
+    <color name="gander_surface_container_highest">#33343A</color>
+    <color name="gander_surface_dim">#121318</color>
+    <color name="gander_surface_bright">#38393F</color>
+    <color name="gander_outline">#8F909A</color>
+    <color name="gander_outline_variant">#45464F</color>
+    <color name="gander_inverse_surface">#E2E2E9</color>
+    <color name="gander_inverse_on_surface">#2F3036</color>
+    <color name="gander_inverse_primary">#3F51B5</color>
+</resources>
